@@ -5,7 +5,7 @@
     <groupId>com.biit.cadt</groupId>
     <artifactId>cadt-translator</artifactId>
     <packaging>jar</packaging>
-    <version>0.1.0</version>
+    <version>0.1.1-SNAPSHOT</version>
     <name>CADT Translation Texts</name>
 
     <parent>
@@ -31,7 +31,7 @@
     <scm>
         <connection>scm:git:git.biit-solutions.com:Java/CadtTranslationTexts.git</connection>
         <developerConnection>scm:git:git.biit-solutions.com:Java/CadtTranslationTexts.git</developerConnection>
-        <tag>cadt-translator-0.1.0</tag>
+        <tag>cadt-translation-texts</tag>
     </scm>
 
     <dependencies>
