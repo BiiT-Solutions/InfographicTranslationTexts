@@ -14,7 +14,7 @@ import java.util.Optional;
 import java.util.UUID;
 
 @Service
-@Order(1)
+@Order(0)
 @Qualifier("textClient")
 public class CadtTextClient implements ITextClient {
 
@@ -42,6 +42,7 @@ public class CadtTextClient implements ITextClient {
     @Override
     public Optional<String> get(String messageId, Locale locale) {
         try {
+            CadtTextsLogger.debug(this.getClass(), "Retrieving text '{}' for locale '{}'", messageId, locale.toLanguageTag());
             return Optional.of(messageSource.getMessage(messageId, null, locale));
         } catch (NoSuchMessageException e) {
             CadtTextsLogger.errorMessage(this.getClass(), e);
