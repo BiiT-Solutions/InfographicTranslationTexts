@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite thread-count="1" verbose="1" name="Cadt Texts">
+
+    <test name="Cadt Texts" enabled="true" preserve-order="true">
+        <groups>
+            <run>
+                <!--                <include name="myEntityRepository"/>-->
+            </run>
+        </groups>
+        <classes>
+            <!--            <class name="com.biit."/>-->
+        </classes>
+    </test>
+</suite>
