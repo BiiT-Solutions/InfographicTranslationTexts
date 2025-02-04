@@ -1,4 +1,4 @@
-package com.biit.cadt.texts.configuration.param;
+package com.biit.infographic.texts.configuration.param;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.InterceptorRegistry;

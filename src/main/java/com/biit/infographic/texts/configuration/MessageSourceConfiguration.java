@@ -1,4 +1,4 @@
-package com.biit.cadt.texts.configuration;
+package com.biit.infographic.texts.configuration;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

@@ -1,6 +1,6 @@
-package com.biit.cadt.texts;
+package com.biit.infographic.texts;
 
-import com.biit.cadt.texts.logger.CadtTextsLogger;
+import com.biit.infographic.texts.logger.CadtTextsLogger;
 import com.biit.ks.dto.TextDTO;
 import com.biit.ks.models.ITextClient;
 import org.springframework.beans.factory.annotation.Qualifier;

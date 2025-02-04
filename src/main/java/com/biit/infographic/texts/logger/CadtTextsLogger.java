@@ -1,4 +1,4 @@
-package com.biit.cadt.texts.logger;
+package com.biit.infographic.texts.logger;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
