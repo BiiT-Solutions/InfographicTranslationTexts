@@ -1,6 +1,6 @@
 package com.biit.infographic.texts;
 
-import com.biit.infographic.texts.logger.CadtTextsLogger;
+import com.biit.infographic.texts.logger.InfographicTranslationTextsLogger;
 import com.biit.ks.dto.TextDTO;
 import com.biit.ks.models.ITextClient;
 import org.springframework.beans.factory.annotation.Qualifier;
@@ -16,11 +16,11 @@ import java.util.UUID;
 @Service
 @Order(0)
 @Qualifier("textClient")
-public class CadtTextClient implements ITextClient {
+public class InfographicTranslationTextClient implements ITextClient {
 
     private final MessageSource messageSource;
 
-    public CadtTextClient(MessageSource messageSource) {
+    public InfographicTranslationTextClient(MessageSource messageSource) {
         this.messageSource = messageSource;
     }
 
@@ -42,10 +42,10 @@ public class CadtTextClient implements ITextClient {
     @Override
     public Optional<String> get(String messageId, Locale locale) {
         try {
-            CadtTextsLogger.debug(this.getClass(), "Retrieving text '{}' for locale '{}'", messageId, locale.toLanguageTag());
+            InfographicTranslationTextsLogger.debug(this.getClass(), "Retrieving text '{}' for locale '{}'", messageId, locale.toLanguageTag());
             return Optional.of(messageSource.getMessage(messageId, null, locale));
         } catch (NoSuchMessageException e) {
-            CadtTextsLogger.errorMessage(this.getClass(), e);
+            InfographicTranslationTextsLogger.errorMessage(this.getClass(), e);
             return Optional.empty();
         }
     }

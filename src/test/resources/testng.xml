@@ -1,7 +1,7 @@
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
-<suite thread-count="1" verbose="1" name="Cadt Texts">
+<suite thread-count="1" verbose="1" name="Infographic Translation Texts">
 
-    <test name="Cadt Texts" enabled="true" preserve-order="true">
+    <test name="Infographic Translation Texts" enabled="true" preserve-order="true">
         <groups>
             <run>
                 <!--                <include name="myEntityRepository"/>-->

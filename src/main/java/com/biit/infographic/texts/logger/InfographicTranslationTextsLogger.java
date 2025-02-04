@@ -6,9 +6,9 @@ import org.slf4j.LoggerFactory;
 /**
  * Defines basic log behavior. Uses log4j.properties.
  */
-public class CadtTextsLogger extends BasicLogger {
+public class InfographicTranslationTextsLogger extends BasicLogger {
 
-    private static final Logger LOGGER = LoggerFactory.getLogger(CadtTextsLogger.class);
+    private static final Logger LOGGER = LoggerFactory.getLogger(InfographicTranslationTextsLogger.class);
 
     /**
      * Events that have business meaning (i.e. creating category, deleting form,
