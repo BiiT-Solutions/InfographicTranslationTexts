@@ -5,7 +5,7 @@
     <groupId>com.biit.cadt</groupId>
     <artifactId>cadt-translator</artifactId>
     <packaging>jar</packaging>
-    <version>0.1.1-SNAPSHOT</version>
+    <version>0.1.2-SNAPSHOT</version>
     <name>CADT Translation Texts</name>
 
     <parent>
