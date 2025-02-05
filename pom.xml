@@ -5,7 +5,7 @@
     <groupId>com.biit.infographic</groupId>
     <artifactId>infographic-translator</artifactId>
     <packaging>jar</packaging>
-    <version>0.1.8-SNAPSHOT</version>
+    <version>0.1.9-SNAPSHOT</version>
     <name>Infographic Translation Texts</name>
 
     <parent>
