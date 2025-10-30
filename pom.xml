@@ -5,7 +5,7 @@
     <groupId>com.biit-solutions.infographic</groupId>
     <artifactId>infographic-translator</artifactId>
     <packaging>jar</packaging>
-    <version>0.1.21</version>
+    <version>0.1.22-SNAPSHOT</version>
     <name>Infographic Translation Texts</name>
 
     <parent>
@@ -45,7 +45,7 @@
         <connection>scm:git:ssh://git@github.com/BiiT-Solutions/InfographicTranslationTexts.git</connection>
         <developerConnection>scm:git:ssh://git@github.com/BiiT-Solutions/InfographicTranslationTexts.git</developerConnection>
         <url>https://github.com/BiiT-Solutions/InfographicTranslationTexts.git</url>
-        <tag>infographic-translator-0.1.21</tag>
+        <tag>infographic-translation-texts</tag>
     </scm>
 
     <dependencies>
